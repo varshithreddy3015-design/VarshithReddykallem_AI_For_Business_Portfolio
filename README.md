@@ -31,3 +31,5 @@ I used generative AI tools as a learning and writing assistant throughout this c
 - Project 6 Chapter 10: Artificial Neural Networks<br>
 - Project 7 Chapter 16: Natural Language Processing<br>
 <br>
+## Link to the Project Notebooks:<br>
+[Link to Project on Google]https://drive.google.com/drive/folders/11aMI5jSSsn4i142YsiRaBUHCiR_Pgw0g?usp=drive_link)
